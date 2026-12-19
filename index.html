@@ -514,7 +514,7 @@
               <!-- Encabezado visual con Foto Real + Tinte Dinámico por Sabor -->
               <div class="relative h-72 overflow-hidden flex items-center justify-center bg-slate-950">
                 <img src="${MODEL_PHOTOS[m.id]}" alt="${m.name}"
-                  class="device-photo w-full h-full object-cover object-center"
+                  class="device-photo w-full h-full object-contain object-center p-4"
                   style="filter: hue-rotate(${activeFlavor.hue}) saturate(1.12);" />
 
                 <!-- Aura de iluminación según el color del sabor elegido -->
