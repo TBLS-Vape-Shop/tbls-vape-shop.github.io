@@ -4,145 +4,145 @@
       "model": "Geek bar CLR",
       "flavor": "Watermelon ice",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 15
     },
     {
       "model": "Geek bar CLR",
       "flavor": "Blue Razz Ice",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 15
     },
     {
       "model": "Geek bar CLR",
       "flavor": "Miami Mint",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek bar CLR",
       "flavor": "Sour Apple Ice",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek bar CLR",
       "flavor": "Triple Berry Ice",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek bar CLR",
       "flavor": "Peach Berry",
       "priceHnl": 720,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse X2",
       "flavor": "watermelon Bull",
       "priceHnl": 800,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse X2",
       "flavor": "Strawberry Bull",
       "priceHnl": 800,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse X2",
       "flavor": "Blue Razz Bull",
       "priceHnl": 800,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse X2",
       "flavor": "Sour FcuKinf Fab",
       "priceHnl": 800,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse X2",
       "flavor": "Wild Cherry Slush",
       "priceHnl": 800,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Pulse 2",
       "flavor": "Watermelon ice",
       "priceHnl": 700,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse 2",
       "flavor": "Blue Razz Ice",
       "priceHnl": 700,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse 2",
       "flavor": "Mexico Mango",
       "priceHnl": 700,
-      "stock": 0
+      "stock": 10
     },
     {
       "model": "Geek Bar Pulse 2",
       "flavor": "Miami Mint",
       "priceHnl": 700,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Pulse 2",
       "flavor": "Strawberry Banana",
       "priceHnl": 700,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Somax",
       "flavor": "watermelon Ice",
       "priceHnl": 840,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Somax",
       "flavor": "Blue Razz Ice",
       "priceHnl": 840,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Somax",
       "flavor": "Mexico Mango",
       "priceHnl": 840,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Somax",
       "flavor": "Strawberry Kiwi Ice",
       "priceHnl": 840,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Meloso Max 2",
       "flavor": "Blue Razz Ice",
       "priceHnl": 550,
-      "stock": 3
+      "stock": 10
     },
     {
       "model": "Geek Bar Meloso Max 2",
       "flavor": "Juice Peach Ice",
       "priceHnl": 550,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Meloso Max 2",
       "flavor": "Mexico Mango",
       "priceHnl": 550,
-      "stock": 0
+      "stock": 5
     },
     {
       "model": "Geek Bar Somax",
       "flavor": "FcuKing Fab",
       "priceHnl": 840,
-      "stock": 0
+      "stock": 5
     }
   ]
 }
